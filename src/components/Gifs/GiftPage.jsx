@@ -481,14 +481,14 @@ export default function GiftPage() {
 
         {/* Gift 1 → Cake */}
         {openedGift === 1 && (
-          <BirthdayCakeScreen key="cake" onBack={() => setOpenedGift(null)} />
+          <BirthdayCakeScreen key="cake" onBack={() => setOpenedGift(2)} />
         )}
 
 {/* Gift 2 → Miss Us */}
 {openedGift === 2 && (
   <MissUsScreen
     key="missus"
-    onBack={() => setOpenedGift(null)}
+    onBack={() => setOpenedGift(3)}
   />
 )}
 
@@ -497,57 +497,7 @@ export default function GiftPage() {
           <LoveLetterScreen key="letter" onBack={() => setOpenedGift(null)} />
         )}
 
-        {/* Gift 2 → Card */}
-        {/* {openedGift === 2 && (
-          <motion.div
-            key="card-2"
-            initial={{ scale: 0.2, opacity: 0, rotate: -15 }}
-            animate={{ scale: [0.2, 1.1, 1], opacity: 1, rotate: [0, -4, 4, 0] }}
-            exit={{ opacity: 0, scale: 0.5 }}
-            transition={{ duration: 0.8, type: "spring" }}
-            className={`bg-gradient-to-br ${surprises[2].bg} rounded-[40px] shadow-2xl px-10 py-14 flex flex-col items-center max-w-[500px] w-full border border-white/50 backdrop-blur-xl`}
-          >
-            <motion.div
-              animate={{ y: [0, -12, 0], rotate: [0, -6, 6, 0] }}
-              transition={{ repeat: Infinity, duration: 2.5 }}
-              className="text-7xl mb-6"
-            >
-              {surprises[2].emoji}
-            </motion.div>
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
-              className="text-4xl md:text-5xl font-extrabold text-[#2f5ea8] mb-5 text-center"
-            >
-              {surprises[2].title}
-            </motion.h2>
-            <motion.p
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.4 }}
-              className="text-lg md:text-2xl text-[#4b5563] text-center leading-9 font-medium"
-            >
-              {surprises[2].text}
-            </motion.p>
-            <div className="flex gap-4 mt-10 flex-wrap justify-center">
-              <motion.button
-                whileHover={{ scale: 1.08 }} whileTap={{ scale: 0.95 }}
-                onClick={() => setOpenedGift(null)}
-                className="bg-[#6fa8dc] hover:bg-[#5d97ce] text-white px-8 py-3 rounded-full text-lg font-semibold shadow-xl transition"
-              >
-                Back to Gifts
-              </motion.button>
-              <motion.button
-                whileHover={{ scale: 1.08 }} whileTap={{ scale: 0.95 }}
-                onClick={() => setOpenedGift(2)}
-                className="bg-white/80 hover:bg-white text-[#2f5ea8] px-8 py-3 rounded-full text-lg font-bold shadow-lg transition"
-              >
-                Open Again ✨
-              </motion.button>
-            </div>
-          </motion.div>
-        )} */}
+   
 
         {/* Home screen */}
         {!openedGift && (
@@ -562,7 +512,7 @@ export default function GiftPage() {
             </motion.h1>
 
             <div className="flex items-center justify-center gap-4 md:gap-10">
-              {[1, 2, 3].map((gift, index) => (
+              {[1].map((gift, index) => (
                 <motion.div
                   key={gift}
                   initial={{ y: 60, opacity: 0, scale: 0.7 }}
@@ -584,14 +534,14 @@ export default function GiftPage() {
               ))}
             </div>
 
-            <motion.p
+            {/* <motion.p
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.8 }}
               className="mt-14 text-[20px] md:text-[28px] font-semibold text-[#2f5ea8] tracking-wide"
             >
               click any gift to open ✨
-            </motion.p>
+            </motion.p> */}
           </motion.div>
         )}
 

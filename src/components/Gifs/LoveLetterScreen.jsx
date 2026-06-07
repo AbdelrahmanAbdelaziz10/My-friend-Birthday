@@ -354,7 +354,7 @@ export default function LoveLetterScreen({ onBack }) {
         // onClick={onBack}
         className="
           absolute
-          bottom-55 sm:bottom-10 lg:bottom-6
+          bottom-20 sm:bottom-10 lg:bottom-6
           left-1/2 -translate-x-1/2
           px-10 py-3
           rounded-full

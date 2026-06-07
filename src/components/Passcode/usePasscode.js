@@ -5,7 +5,7 @@ export default function usePasscode() {
   const [isUnlocked, setIsUnlocked] = useState(false);
   const [error, setError] = useState(false);
 
-  const correctPasscode = "255200";
+  const correctPasscode = "205200";
 
   const handleDelete = () => {
     if (isUnlocked) return;

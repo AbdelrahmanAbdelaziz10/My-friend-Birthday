@@ -165,7 +165,7 @@ export default function BirthdayCakeScreen({ onBack }) {
             <motion.button whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.95 }}
               onClick={onBack}
               className="text-white/75 hover:text-white text-sm font-bold tracking-wider transition mt-1">
-              ← Back to Gifts
+              Next Surprise
             </motion.button>
           </motion.div>
         )}
